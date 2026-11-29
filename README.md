@@ -6,9 +6,9 @@
 <p align="center"><strong>Кино. В вашем ритме.</strong><br>Фильмы, сериалы, мультфильмы и аниме — на большом экране и в телефоне.</p>
 
 <p align="center">
-  <a href="https://github.com/voxo-app/voxo/releases/latest/download/voxo-android-tv.apk"><strong>Скачать для Android TV</strong></a>
+  <a href="https://github.com/voxo-app/voxo/releases/latest/download/voxo-android.apk"><strong>Скачать для Android TV</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/voxo-app/voxo/releases/latest/download/voxo-android-tv.apk"><strong>Скачать для Android</strong></a>
+  <a href="https://github.com/voxo-app/voxo/releases/latest/download/voxo-android.apk"><strong>Скачать для Android</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/voxo-app/voxo/releases/latest">Что нового</a>
 </p>
@@ -21,11 +21,11 @@ VOXO объединяет каталог, поиск источников и п�
 
 ## Ваш следующий фильм — уже здесь
 
-![Главная VOXO на Android TV: продолжение просмотра и популярные фильмы](assets/screenshots/tv-home.png)
+![Главная VOXO на Android TV: популярные фильмы и сериалы](assets/screenshots/tv-home.png)
 
 - **Каталог на любой вечер.** Фильмы, сериалы, мультфильмы и аниме в отдельных разделах.
 - **Поиск и фильтры.** Ищите по названию, выбирайте жанр, страну, год и рейтинг.
-- **Продолжить просмотр.** Недосмотренные фильмы и серии доступны прямо с главной.
+- **Продолжить просмотр.** Недосмотренные фильмы и серии доступны в «Моё → История».
 - **Избранное.** Собирайте собственный список того, что хочется посмотреть.
 - **Новости кино и сериалов.** Читайте новости внутри приложения.
 
@@ -66,9 +66,8 @@ VOXO объединяет каталог, поиск источников и п�
 
 | Устройство | Сборка |
 | --- | --- |
-| Android TV / Google TV, телевизоры и приставки | [voxo-android-tv.apk](https://github.com/voxo-app/voxo/releases/latest/download/voxo-android-tv.apk) |
-| Android-телефоны и планшеты, новая установка | [Универсальный APK](https://github.com/voxo-app/voxo/releases/latest/download/voxo-android-tv.apk) |
-| Установлен старый VOXO на телефоне или планшете | [Переходный APK](https://github.com/voxo-app/voxo/releases/latest/download/voxo-android-mobile.apk) |
+| Android TV / Google TV, телевизоры и приставки | [voxo-android.apk](https://github.com/voxo-app/voxo/releases/latest/download/voxo-android.apk) |
+| Android-телефоны и планшеты, новая установка | [Универсальный APK](https://github.com/voxo-app/voxo/releases/latest/download/voxo-android.apk) |
 
 1. Для новой установки скачайте универсальный APK. Опубликованные сборки предназначены для Android 7.0+ на ARM.
 2. Откройте APK и разрешите установку из выбранного источника, если Android попросит.
