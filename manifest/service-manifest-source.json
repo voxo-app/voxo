@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 25,
-  "issuedAt": "2026-11-30T17:01:22Z",
-  "expiresAt": "2026-12-07T17:01:22Z",
-  "staleUntil": "2026-12-29T17:01:22Z",
+  "sequence": 26,
+  "issuedAt": "2026-12-05T14:26:53Z",
+  "expiresAt": "2026-12-12T14:26:53Z",
+  "staleUntil": "2027-01-03T14:26:53Z",
   "routing": {
     "mode": "weighted-session",
     "failurePolicy": "retry-next",
