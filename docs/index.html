@@ -25,7 +25,7 @@
     <nav aria-label="Разделы сайта">
       <a href="#features">Возможности</a>
       <a href="#faq">Вопросы</a>
-      <a class="release-link" href="#release">Готовлю релиз <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="release-link" href="https://github.com/voxo-app/voxo/releases/download/v1.0.0/voxo-android.apk">Скачать APK <svg aria-hidden="true"><use href="#arrow"/></svg></a>
       <a class="telegram" href="https://t.me/voxoapp" aria-label="Открыть канал VOXO в Telegram"><svg aria-hidden="true"><use href="#plane"/></svg>Telegram</a>
     </nav>
   </header>
@@ -92,17 +92,21 @@
         <img src="assets/tv.png" alt="" width="512" height="512" loading="lazy">
         <div class="release-info">
           <span class="edition">VOXO 1.0.0</span>
-          <h2 id="release-title">Готовлю релиз</h2>
-          <p>Я переписал VOXO на Kotlin. Один APK подойдёт для телевизора, приставки, смартфона и планшета. О выходе версии 1.0.0 напишу в Telegram, а ссылку на скачивание добавлю здесь.</p>
-          <a class="telegram" href="https://t.me/voxoapp"><svg aria-hidden="true"><use href="#plane"/></svg>Подписаться в Telegram</a>
+          <h2 id="release-title">Установка</h2>
+          <p>Я переписал VOXO на Kotlin. Один файл подходит для телевизора, приставки, смартфона и планшета.</p>
+          <div class="downloads">
+            <a class="download" href="https://github.com/voxo-app/voxo/releases/download/v1.0.0/voxo-android.apk"><svg aria-hidden="true"><use href="#arrow"/></svg>Скачать APK · 29,7 МБ</a>
+            <a class="handle" href="https://t.me/voxoapp"><svg aria-hidden="true"><use href="#plane"/></svg>Подписаться в Telegram</a>
+          </div>
           <div class="requirements">Android 7.0 и новее <span aria-hidden="true">·</span> ARM64 или ARMv7</div>
           <details>
             <summary>Как установить VOXO</summary>
             <ol>
-              <li>После выпуска скачайте <b>voxo-android.apk</b>. На телевизор файл можно перенести с помощью USB-накопителя.</li>
+              <li>Скачайте <b>voxo-android.apk</b>. На телевизор файл можно перенести с помощью USB-накопителя.</li>
               <li>Откройте APK через файловый менеджер. Если Android запросит разрешение на установку, предоставьте его этому приложению.</li>
-              <li>Подтвердите установку в Android.</li>
+              <li>Подтвердите установку в Android. В дальнейшем VOXO сам проверит наличие обновлений.</li>
             </ol>
+            <a class="handle" href="https://github.com/voxo-app/voxo/releases/download/v1.0.0/SHA256SUMS.txt">Контрольные суммы SHA-256</a>
           </details>
         </div>
       </div>
@@ -119,7 +123,7 @@
           <p><img src="assets/tmdb.svg" width="92" height="12" alt="TMDB"></p>
           <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
         </details>
-        <details><summary>Обновится ли старая версия?</summary><p>Версия 1.0.0 устанавливается отдельно. Старое приложение можно оставить, но его история и избранное автоматически не перенесутся. После установки VOXO будет проверять обновления при запуске. Каждую установку нужно подтвердить в Android.</p></details>
+        <details><summary>Обновится ли старая версия?</summary><p>Версия 1.0.0 <a href="#release">устанавливается отдельно</a>. Старое приложение можно оставить, но его история и избранное автоматически не перенесутся. После установки VOXO будет проверять обновления при запуске. Каждую установку нужно подтвердить в Android.</p></details>
       </div>
     </section>
     <section class="wrap split contacts" id="contacts" aria-labelledby="contact-title">

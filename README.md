@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <strong>Готовлю релиз 1.0.0</strong>　·　<a href="#экраны-voxo">Экраны</a>　·　<a href="#установка">Установка</a>　·　<strong><a href="https://t.me/voxoapp">Подписаться в Telegram</a></strong>
+  <strong><a href="https://github.com/voxo-app/voxo/releases/download/v1.0.0/voxo-android.apk">Скачать APK · 1.0.0</a></strong>　·　<a href="#экраны-voxo">Экраны</a>　·　<a href="#установка">Установка</a>　·　<strong><a href="https://t.me/voxoapp">Подписаться в Telegram</a></strong>
 </p>
 
 Я переписал VOXO на Kotlin. Один APK подходит для Android TV, приставок, смартфонов и планшетов. На телевизоре управляйте пультом, на телефоне листайте каталог пальцем. Для просмотра не нужен аккаунт VOXO.
@@ -42,9 +42,9 @@
 
 ## Установка
 
-**Android 7.0 или новее · ARM64 или ARMv7.** Ссылка на APK появится здесь после публикации версии 1.0.0.
+**Android 7.0 или новее · ARM64 или ARMv7.** 29,7 МБ · [SHA-256](https://github.com/voxo-app/voxo/releases/download/v1.0.0/SHA256SUMS.txt)
 
-1. Скачайте `voxo-android.apk`. На телевизор его можно перенести с USB-накопителя.
+1. Скачайте [voxo-android.apk](https://github.com/voxo-app/voxo/releases/download/v1.0.0/voxo-android.apk). На телевизор его можно перенести с USB-накопителя.
 2. Откройте файл. Если потребуется, разрешите установку из выбранного файлового менеджера.
 3. Подтвердите установку в Android.
 
