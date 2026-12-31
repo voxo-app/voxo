@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09080e">
+  <meta name="description" content="VOXO — бесплатное приложение для фильмов, сериалов и прямого эфира на Android TV, смартфонах и планшетах. Без регистрации.">
+  <title>VOXO — кино и ТВ на Android</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="preload" href="assets/Manrope-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="plane" viewBox="0 0 24 24"><path d="M21.7 3.5 2 11.2c-.9.4-.8 1.1.1 1.4l5 1.6 11.7-7.4-9.2 8.6-.3 4.7 3.2-3.1 5.2 3.9c.7.5 1.3.2 1.5-.6l3.6-15.9c.2-.9-.3-1.3-1.1-.9Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="tv" viewBox="0 0 24 24"><rect x="1.5" y="3.5" width="21" height="14" rx="2.5"/><path d="M8 21h8m-4-3v3"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="1.5" width="12" height="21" rx="2.5"/><path d="M11 19h2"/></symbol>
+    <symbol id="tablet" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="M10.5 17h3"/></symbol>
+  </defs></svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="wrap">
+    <a class="brand" aria-label="VOXO · В начало" href="#top"><img src="assets/icon.png" width="52" height="52" alt=""></a>
+    <nav aria-label="Разделы сайта">
+      <a href="#features">Возможности</a>
+      <a href="#faq">Вопросы</a>
+      <a class="release-link" href="#release">Готовлю релиз <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="telegram" href="https://t.me/voxoapp" aria-label="Открыть канал VOXO в Telegram"><svg aria-hidden="true"><use href="#plane"/></svg>Telegram</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="opening" aria-labelledby="name">
+      <div class="wrap hero">
+        <div class="copy">
+          <p class="edition">Один APK для всех устройств</p>
+          <h1 id="name">VOXO</h1>
+          <p>Кино, сериалы и прямой эфир.<br>Бесплатно, без регистрации.</p>
+        </div>
+        <div class="devices" role="group" aria-label="Интерфейс VOXO на двух устройствах">
+          <div class="television">
+            <button type="button" class="screen" data-platform="tv" aria-haspopup="dialog" aria-label="Увеличить экран телевизора">
+              <img src="assets/tv-home.webp" alt="Главная VOXO на Android TV" width="1920" height="1080" fetchpriority="high">
+            </button>
+          </div>
+          <button type="button" class="screen mobile" data-platform="ph" aria-haspopup="dialog" aria-label="Увеличить экран смартфона">
+            <img src="assets/ph-home.webp" alt="Главная VOXO на смартфоне" width="1080" height="2400" fetchpriority="high">
+          </button>
+        </div>
+        <ul class="platforms" aria-label="Поддерживаемые устройства Android">
+          <li><svg aria-hidden="true"><use href="#tv"/></svg>Android TV</li>
+          <li><svg aria-hidden="true"><use href="#phone"/></svg>Смартфон</li>
+          <li><svg aria-hidden="true"><use href="#tablet"/></svg>Планшет</li>
+        </ul>
+        <div class="controls" role="group" aria-label="Снимки приложения" hidden>
+          <button type="button" data-step="-1" aria-label="Предыдущий экран"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <div class="counter" aria-live="polite" aria-atomic="true">
+            <span class="number">01</span><span class="track"></span><span class="total">05</span>
+            <span class="caption">Главная</span>
+          </div>
+          <button type="button" data-step="1" aria-label="Следующий экран"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap features" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Внутри VOXO</h2>
+      <div class="experience">
+        <figure>
+          <button class="screen catalog" type="button" data-platform="feature" aria-haspopup="dialog" aria-label="Увеличить карточку фильма">
+            <img src="assets/tv-film.webp" alt="Карточка фильма «Дюна: Часть третья» на Android TV" width="1920" height="1080" loading="lazy">
+          </button>
+          <button class="screen catalog" type="button" data-platform="tablet" aria-haspopup="dialog" aria-label="Увеличить плеер на планшете" hidden>
+            <img src="assets/tablet-player.png" alt="Плеер VOXO на планшете Samsung во время просмотра «Большого Бака»" width="760" height="476" loading="lazy">
+          </button>
+          <figcaption class="views">
+            <div class="view-options" role="group" aria-label="Снимки интерфейса" hidden>
+              <button type="button" aria-pressed="true" data-view="feature">Карточка · ТВ</button>
+              <button type="button" aria-pressed="false" data-view="tablet">Плеер · Планшет</button>
+            </div>
+            <span class="credit" hidden>Big Buck Bunny © 2008 <a href="https://peach.blender.org/about/">Blender Foundation</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span>
+          </figcaption>
+        </figure>
+        <div class="list">
+          <div><h3>Кино и сериалы</h3><p>Выберите источник и озвучку. Если доступны разные варианты качества, их можно переключать в плеере.</p></div>
+          <div><h3>Телевидение и спорт</h3><p>Открывайте прямые эфиры и сохраняйте любимые каналы в избранном.</p></div>
+          <div><h3>Просмотр без сети</h3><p>Загрузите фильм или серию на телефон или планшет, чтобы посмотреть в дороге.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="release" id="release" aria-labelledby="release-title">
+      <div class="wrap">
+        <img src="assets/tv.png" alt="" width="512" height="512" loading="lazy">
+        <div class="release-info">
+          <span class="edition">VOXO 1.0.0</span>
+          <h2 id="release-title">Готовлю релиз</h2>
+          <p>Я переписал VOXO на Kotlin. Один APK подойдёт для телевизора, приставки, смартфона и планшета. О выходе версии 1.0.0 напишу в Telegram, а ссылку на скачивание добавлю здесь.</p>
+          <a class="telegram" href="https://t.me/voxoapp"><svg aria-hidden="true"><use href="#plane"/></svg>Подписаться в Telegram</a>
+          <div class="requirements">Android 7.0 и новее <span aria-hidden="true">·</span> ARM64 или ARMv7</div>
+          <details>
+            <summary>Как установить VOXO</summary>
+            <ol>
+              <li>После выпуска скачайте <b>voxo-android.apk</b>. На телевизор файл можно перенести с помощью USB-накопителя.</li>
+              <li>Откройте APK через файловый менеджер. Если Android запросит разрешение на установку, предоставьте его этому приложению.</li>
+              <li>Подтвердите установку в Android.</li>
+            </ol>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="wrap split faq" id="faq" aria-labelledby="questions-title">
+      <h2 id="questions-title">Вопросы</h2>
+      <div>
+        <details><summary>Нужен ли аккаунт VOXO?</summary><p>Нет. Регистрация и вход не нужны. История просмотра, избранное и настройки хранятся на устройстве.</p></details>
+        <details><summary>Что делать, если не загружаются каталог или постеры?</summary><p>Для обхода блокировок я встроил Cloudflare WARP через AmneziaWG и ByeDPI. В разделе «Настройки → Подключение» выберите другой режим и нажмите «Проверить каталог и постер». Режим действует только внутри VOXO.</p></details>
+        <details><summary>Подойдёт ли мой телевизор?</summary><p>VOXO рассчитан на Android TV и телевизоры с Google TV. Для телевизора с другой системой можно использовать приставку на Android TV. Управление работает с пульта.</p></details>
+        <details><summary>Что доступно без интернета?</summary><p>На смартфоне и планшете можно смотреть уже скачанные файлы. Для обновления каталога, поиска источников и прямого эфира нужен интернет. Доступность видео зависит от внешних сервисов.</p></details>
+        <details><summary>Откуда данные о фильмах?</summary>
+          <p>Описания, постеры и сведения об актёрах предоставляет TMDB.</p>
+          <p><img src="assets/tmdb.svg" width="92" height="12" alt="TMDB"></p>
+          <p lang="en">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+        </details>
+        <details><summary>Обновится ли старая версия?</summary><p>Версия 1.0.0 устанавливается отдельно. Старое приложение можно оставить, но его история и избранное автоматически не перенесутся. После установки VOXO будет проверять обновления при запуске. Каждую установку нужно подтвердить в Android.</p></details>
+      </div>
+    </section>
+    <section class="wrap split contacts" id="contacts" aria-labelledby="contact-title">
+      <h2 id="contact-title">VOXO в Telegram</h2>
+      <div>
+        <a class="handle" href="https://t.me/voxoapp"><svg aria-hidden="true"><use href="#plane"/></svg>@voxoapp</a>
+        <p>В канале публикую новости, инструкции по установке и список изменений к каждому выпуску.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© VOXO</span><a href="privacy.html">Конфиденциальность</a><a href="#top">Наверх <svg aria-hidden="true"><use href="#arrow"/></svg></a></footer>
+  <dialog aria-labelledby="viewer-title">
+    <div class="viewer">
+      <div class="bar">
+        <h2 id="viewer-title">Снимок экрана</h2>
+        <button type="button" class="close" aria-label="Закрыть" autofocus>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+      </div>
+      <div class="media">
+        <img id="zoom" alt="">
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
